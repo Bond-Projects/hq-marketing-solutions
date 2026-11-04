@@ -1,0 +1,305 @@
+@import "tailwindcss";
+
+/* =========================================================
+   THEME INLINE — maps Tailwind utilities to CSS variables
+   so colors switch automatically with .dark / .light on <html>
+   ========================================================= */
+@theme inline {
+  /* ── Colors ─────────────────────────────────────────── */
+  --color-primary:                    var(--primary);
+  --color-primary-container:          var(--primary-container);
+  --color-on-primary:                 var(--on-primary);
+  --color-on-primary-container:       var(--on-primary-container);
+  --color-on-primary-fixed:           var(--on-primary-fixed);
+  --color-on-primary-fixed-variant:   var(--on-primary-fixed-variant);
+  --color-primary-fixed:              var(--primary-fixed);
+  --color-primary-fixed-dim:          var(--primary-fixed-dim);
+  --color-inverse-primary:            var(--inverse-primary);
+  --color-surface-tint:               var(--surface-tint);
+
+  --color-secondary:                  var(--secondary);
+  --color-secondary-container:        var(--secondary-container);
+  --color-on-secondary:               var(--on-secondary);
+  --color-on-secondary-container:     var(--on-secondary-container);
+  --color-secondary-fixed:            var(--secondary-fixed);
+  --color-secondary-fixed-dim:        var(--secondary-fixed-dim);
+  --color-on-secondary-fixed:         var(--on-secondary-fixed);
+  --color-on-secondary-fixed-variant: var(--on-secondary-fixed-variant);
+
+  --color-tertiary:                   var(--tertiary);
+  --color-tertiary-container:         var(--tertiary-container);
+  --color-on-tertiary:                var(--on-tertiary);
+  --color-on-tertiary-container:      var(--on-tertiary-container);
+  --color-tertiary-fixed:             var(--tertiary-fixed);
+  --color-tertiary-fixed-dim:         var(--tertiary-fixed-dim);
+  --color-on-tertiary-fixed:          var(--on-tertiary-fixed);
+  --color-on-tertiary-fixed-variant:  var(--on-tertiary-fixed-variant);
+
+  --color-surface:                    var(--surface);
+  --color-surface-dim:                var(--surface-dim);
+  --color-surface-bright:             var(--surface-bright);
+  --color-surface-variant:            var(--surface-variant);
+  --color-surface-container-lowest:   var(--surface-container-lowest);
+  --color-surface-container-low:      var(--surface-container-low);
+  --color-surface-container:          var(--surface-container);
+  --color-surface-container-high:     var(--surface-container-high);
+  --color-surface-container-highest:  var(--surface-container-highest);
+  --color-inverse-surface:            var(--inverse-surface);
+  --color-inverse-on-surface:         var(--inverse-on-surface);
+
+  --color-on-surface:                 var(--on-surface);
+  --color-on-surface-variant:         var(--on-surface-variant);
+  --color-on-background:              var(--on-background);
+  --color-background:                 var(--background);
+
+  --color-outline:                    var(--outline);
+  --color-outline-variant:            var(--outline-variant);
+
+  --color-error:                      var(--error);
+  --color-error-container:            var(--error-container);
+  --color-on-error:                   var(--on-error);
+  --color-on-error-container:         var(--on-error-container);
+
+  /* ── Typography — font families ─────────────────────── */
+  --font-display-hero:        var(--font-plus-jakarta), "Plus Jakarta Sans", sans-serif;
+  --font-display-hero-mobile: var(--font-plus-jakarta), "Plus Jakarta Sans", sans-serif;
+  --font-headline-lg:         var(--font-plus-jakarta), "Plus Jakarta Sans", sans-serif;
+  --font-headline-lg-mobile:  var(--font-plus-jakarta), "Plus Jakarta Sans", sans-serif;
+  --font-headline-md:         var(--font-plus-jakarta), "Plus Jakarta Sans", sans-serif;
+  --font-headline-sm:         var(--font-plus-jakarta), "Plus Jakarta Sans", sans-serif;
+  --font-body-lg:             var(--font-inter), "Inter", sans-serif;
+  --font-body-md:             var(--font-inter), "Inter", sans-serif;
+  --font-body-sm:             var(--font-inter), "Inter", sans-serif;
+  --font-label-badge:         var(--font-inter), "Inter", sans-serif;
+  --font-label-code:          var(--font-jetbrains-mono), "JetBrains Mono", monospace;
+  --font-label-metric:        var(--font-jetbrains-mono), "JetBrains Mono", monospace;
+
+  /* ── Typography — font sizes ─────────────────────────── */
+  --text-display-hero:                     4rem;
+  --text-display-hero--line-height:        4.5rem;
+  --text-display-hero--letter-spacing:     -0.03em;
+  --text-display-hero--font-weight:        800;
+
+  --text-display-hero-mobile:              2.5rem;
+  --text-display-hero-mobile--line-height: 3rem;
+  --text-display-hero-mobile--letter-spacing: -0.025em;
+  --text-display-hero-mobile--font-weight: 800;
+
+  --text-headline-lg:                  3rem;
+  --text-headline-lg--line-height:     3.5rem;
+  --text-headline-lg--letter-spacing:  -0.025em;
+  --text-headline-lg--font-weight:     700;
+
+  --text-headline-lg-mobile:                2rem;
+  --text-headline-lg-mobile--line-height:   2.5rem;
+  --text-headline-lg-mobile--letter-spacing:-0.02em;
+  --text-headline-lg-mobile--font-weight:   700;
+
+  --text-headline-md:                  2rem;
+  --text-headline-md--line-height:     2.5rem;
+  --text-headline-md--letter-spacing:  -0.02em;
+  --text-headline-md--font-weight:     600;
+
+  --text-headline-sm:                  1.5rem;
+  --text-headline-sm--line-height:     2rem;
+  --text-headline-sm--letter-spacing:  -0.015em;
+  --text-headline-sm--font-weight:     600;
+
+  --text-body-lg:                      1.125rem;
+  --text-body-lg--line-height:         1.75rem;
+  --text-body-lg--letter-spacing:      -0.01em;
+  --text-body-lg--font-weight:         400;
+
+  --text-body-md:                      1rem;
+  --text-body-md--line-height:         1.5rem;
+  --text-body-md--font-weight:         400;
+
+  --text-body-sm:                      0.875rem;
+  --text-body-sm--line-height:         1.25rem;
+  --text-body-sm--font-weight:         400;
+
+  --text-label-badge:                  0.75rem;
+  --text-label-badge--line-height:     1rem;
+  --text-label-badge--letter-spacing:  0.04em;
+  --text-label-badge--font-weight:     600;
+
+  --text-label-code:                   0.75rem;
+  --text-label-code--line-height:      1rem;
+  --text-label-code--letter-spacing:   0.06em;
+  --text-label-code--font-weight:      500;
+
+  --text-label-metric:                 2.25rem;
+  --text-label-metric--line-height:    2.5rem;
+  --text-label-metric--letter-spacing: -0.02em;
+  --text-label-metric--font-weight:    700;
+
+  /* ── Spacing ─────────────────────────────────────────── */
+  --spacing-space-xs:          0.25rem;
+  --spacing-space-sm:          0.5rem;
+  --spacing-space-md:          1rem;
+  --spacing-space-lg:          1.5rem;
+  --spacing-space-xl:          2.5rem;
+  --spacing-margin:            1rem;
+  --spacing-margin-tablet:     2rem;
+  --spacing-margin-desktop:    4rem;
+  --spacing-gutter:            1.5rem;
+  --spacing-gutter-desktop:    2rem;
+
+  /* ── Border radius ───────────────────────────────────── */
+  --radius-DEFAULT: 0.25rem;
+  --radius-lg:      0.5rem;
+  --radius-xl:      0.75rem;
+  --radius-2xl:     1rem;
+  --radius-3xl:     1.5rem;
+  --radius-full:    9999px;
+}
+
+/* =========================================================
+   LIGHT MODE (default)  — HQ Marketing Solutions Light
+   ========================================================= */
+:root,
+html.light,
+html[data-theme="light"] {
+  --primary:                    #4f46e5;
+  --primary-container:          #4f46e5;
+  --on-primary:                 #ffffff;
+  --on-primary-container:       #ffffff;
+  --on-primary-fixed:           #0f0069;
+  --on-primary-fixed-variant:   #3323cc;
+  --primary-fixed:              #e2dfff;
+  --primary-fixed-dim:          #c3c0ff;
+  --inverse-primary:            #c3c0ff;
+  --surface-tint:               #4d44e3;
+
+  --secondary:                  #7c3aed;
+  --secondary-container:        #ede9fe;
+  --on-secondary:               #ffffff;
+  --on-secondary-container:     #4c1d95;
+  --secondary-fixed:            #eaddff;
+  --secondary-fixed-dim:        #d2bbff;
+  --on-secondary-fixed:         #25005a;
+  --on-secondary-fixed-variant: #5a00c6;
+
+  --tertiary:                   #0284c7;
+  --tertiary-container:         #e0f2fe;
+  --on-tertiary:                #ffffff;
+  --on-tertiary-container:      #0369a1;
+  --tertiary-fixed:             #acedff;
+  --tertiary-fixed-dim:         #4cd7f6;
+  --on-tertiary-fixed:          #001f26;
+  --on-tertiary-fixed-variant:  #004e5c;
+
+  --surface:                    #f8fafc;
+  --surface-dim:                #f1f5f9;
+  --surface-bright:             #ffffff;
+  --surface-variant:            #f1f5f9;
+  --surface-container-lowest:   #ffffff;
+  --surface-container-low:      #f8fafc;
+  --surface-container:          #ffffff;
+  --surface-container-high:     #e2e8f0;
+  --surface-container-highest:  #f1f5f9;
+  --inverse-surface:            #1e293b;
+  --inverse-on-surface:         #eef0ff;
+
+  --on-surface:                 #0f172a;
+  --on-surface-variant:         #475569;
+  --on-background:              #0f172a;
+  --background:                 #f8fafc;
+
+  --outline:                    #94a3b8;
+  --outline-variant:            #e2e8f0;
+
+  --error:                      #ba1a1a;
+  --error-container:            #ffdad6;
+  --on-error:                   #ffffff;
+  --on-error-container:         #93000a;
+}
+
+/* =========================================================
+   DARK MODE — HQ Marketing Solutions Dark (Obsidian Kinetic)
+   ========================================================= */
+html.dark,
+html[data-theme="dark"] {
+  --primary:                    #d2bbff;
+  --primary-container:          #7c3aed;
+  --on-primary:                 #3f008e;
+  --on-primary-container:       #ede0ff;
+  --on-primary-fixed:           #25005a;
+  --on-primary-fixed-variant:   #5a00c6;
+  --primary-fixed:              #eaddff;
+  --primary-fixed-dim:          #d2bbff;
+  --inverse-primary:            #732ee4;
+  --surface-tint:               #d2bbff;
+
+  --secondary:                  #c3c0ff;
+  --secondary-container:        #3626ce;
+  --on-secondary:               #1d00a5;
+  --on-secondary-container:     #b3b1ff;
+  --secondary-fixed:            #e2dfff;
+  --secondary-fixed-dim:        #c3c0ff;
+  --on-secondary-fixed:         #0f0069;
+  --on-secondary-fixed-variant: #3323cc;
+
+  --tertiary:                   #4cd7f6;
+  --tertiary-container:         #007184;
+  --on-tertiary:                #003640;
+  --on-tertiary-container:      #b7efff;
+  --tertiary-fixed:             #acedff;
+  --tertiary-fixed-dim:         #4cd7f6;
+  --on-tertiary-fixed:          #001f26;
+  --on-tertiary-fixed-variant:  #004e5c;
+
+  --surface:                    #131317;
+  --surface-dim:                #131317;
+  --surface-bright:             #39393d;
+  --surface-variant:            #353439;
+  --surface-container-lowest:   #0e0e12;
+  --surface-container-low:      #1b1b1f;
+  --surface-container:          #1f1f23;
+  --surface-container-high:     #2a292e;
+  --surface-container-highest:  #353439;
+  --inverse-surface:            #e4e1e7;
+  --inverse-on-surface:         #303034;
+
+  --on-surface:                 #e4e1e7;
+  --on-surface-variant:         #ccc3d8;
+  --on-background:              #e4e1e7;
+  --background:                 #131317;
+
+  --outline:                    #958da1;
+  --outline-variant:            #4a4455;
+
+  --error:                      #ffb4ab;
+  --error-container:            #93000a;
+  --on-error:                   #690005;
+  --on-error-container:         #ffdad6;
+}
+
+/* =========================================================
+   BASE STYLES
+   ========================================================= */
+@layer base {
+  html, body {
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    overscroll-behavior: none;
+    background-color: var(--surface);
+    color: var(--on-surface);
+    font-family: "Inter", sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  main > :first-child { margin-top: 0 !important; }
+  main > :last-child  { margin-bottom: 0 !important; }
+
+  ::-webkit-scrollbar { display: none; }
+
+  ::selection {
+    background-color: var(--primary-container);
+    color: var(--on-primary-container);
+  }
+}
