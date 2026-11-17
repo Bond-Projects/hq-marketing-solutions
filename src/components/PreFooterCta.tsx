@@ -50,7 +50,7 @@ export default function PreFooterCta() {
               e.preventDefault();
               alert("Redirecting to executive calendar slot picker...");
             }}
-            className="w-full sm:w-auto text-center px-space-xl py-5 rounded-full bg-primary-container text-on-primary font-headline-sm text-base font-bold shadow-[0_0_36px_rgba(124,58,237,0.5)] hover:shadow-[0_0_50px_rgba(124,58,237,0.8)] hover:bg-primary transition-all flex items-center justify-center gap-space-sm"
+            className="w-full sm:w-auto text-center px-space-xl py-5 rounded-full bg-primary-container text-on-primary font-headline-sm text-base font-bold shadow-[0_0_36px_rgba(11,78,162,0.5)] hover:shadow-[0_0_50px_rgba(11,78,162,0.8)] hover:bg-primary transition-all flex items-center justify-center gap-space-sm"
           >
             <span className="material-symbols-outlined text-[20px]">calendar_month</span>
             <span>Reserve 45-Min Growth Diagnosis</span>

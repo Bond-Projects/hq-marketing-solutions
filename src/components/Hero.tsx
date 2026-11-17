@@ -1,6 +1,15 @@
+import Image from "next/image";
+
 export default function Hero() {
   return (
     <section className="relative w-full max-w-[1440px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop pt-space-xl pb-space-xl flex flex-col items-center text-center">
+      <Image
+        src="/hq-logo.jpeg"
+        alt="HQ Marketing Solutions"
+        width={176}
+        height={176}
+        className="w-36 h-36 sm:w-44 sm:h-44 object-contain mb-space-sm"
+      />
       {/* Brand Motto / Headliner Pill */}
       <div className="inline-flex items-center gap-2 sm:gap-space-sm px-3.5 sm:px-space-md py-1.5 sm:py-2 rounded-full bg-surface-container-high/70 backdrop-blur-md border border-outline-variant/40 shadow-sm">
         <span className="relative flex h-2.5 w-2.5">
@@ -40,7 +49,7 @@ export default function Hero() {
       <div className="mt-space-xl flex flex-wrap items-center justify-center gap-space-md">
         <a
           href="#growth-estimator"
-          className="group px-space-xl py-4 rounded-full bg-primary-container text-on-primary font-body-md text-body-md font-semibold shadow-[0_0_32px_rgba(124,58,237,0.45)] hover:shadow-[0_0_44px_rgba(124,58,237,0.7)] hover:bg-primary transition-all flex items-center gap-space-sm"
+          className="group px-space-xl py-4 rounded-full bg-primary-container text-on-primary font-body-md text-body-md font-semibold shadow-[0_0_32px_rgba(11,78,162,0.45)] hover:shadow-[0_0_44px_rgba(11,78,162,0.7)] hover:bg-primary transition-all flex items-center gap-space-sm"
         >
           <span>Request Growth Blueprint</span>
           <span className="material-symbols-outlined text-[18px] group-hover:translate-x-1 transition-transform">

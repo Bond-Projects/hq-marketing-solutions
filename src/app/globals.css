@@ -160,34 +160,34 @@
 :root,
 html.light,
 html[data-theme="light"] {
-  --primary:                    #4f46e5;
-  --primary-container:          #4f46e5;
+  --primary:                    #0b4ea2;
+  --primary-container:          #0b4ea2;
   --on-primary:                 #ffffff;
   --on-primary-container:       #ffffff;
-  --on-primary-fixed:           #0f0069;
-  --on-primary-fixed-variant:   #3323cc;
-  --primary-fixed:              #e2dfff;
-  --primary-fixed-dim:          #c3c0ff;
-  --inverse-primary:            #c3c0ff;
-  --surface-tint:               #4d44e3;
+  --on-primary-fixed:           #062d60;
+  --on-primary-fixed-variant:   #0b4ea2;
+  --primary-fixed:              #d9e7ff;
+  --primary-fixed-dim:          #acc9f5;
+  --inverse-primary:            #acc9f5;
+  --surface-tint:               #0b4ea2;
 
-  --secondary:                  #7c3aed;
-  --secondary-container:        #ede9fe;
+  --secondary:                  #0d8ee8;
+  --secondary-container:        #dff2ff;
   --on-secondary:               #ffffff;
-  --on-secondary-container:     #4c1d95;
-  --secondary-fixed:            #eaddff;
-  --secondary-fixed-dim:        #d2bbff;
-  --on-secondary-fixed:         #25005a;
-  --on-secondary-fixed-variant: #5a00c6;
+  --on-secondary-container:     #07548b;
+  --secondary-fixed:            #dff2ff;
+  --secondary-fixed-dim:        #b8e3ff;
+  --on-secondary-fixed:         #003452;
+  --on-secondary-fixed-variant: #07548b;
 
-  --tertiary:                   #0284c7;
-  --tertiary-container:         #e0f2fe;
+  --tertiary:                   #f97316;
+  --tertiary-container:         #ffeadb;
   --on-tertiary:                #ffffff;
-  --on-tertiary-container:      #0369a1;
-  --tertiary-fixed:             #acedff;
-  --tertiary-fixed-dim:         #4cd7f6;
-  --on-tertiary-fixed:          #001f26;
-  --on-tertiary-fixed-variant:  #004e5c;
+  --on-tertiary-container:      #a13d00;
+  --tertiary-fixed:             #ffdcc8;
+  --tertiary-fixed-dim:         #ffb38b;
+  --on-tertiary-fixed:          #3b1200;
+  --on-tertiary-fixed-variant:  #a13d00;
 
   --surface:                    #f8fafc;
   --surface-dim:                #f1f5f9;
@@ -220,34 +220,34 @@ html[data-theme="light"] {
    ========================================================= */
 html.dark,
 html[data-theme="dark"] {
-  --primary:                    #d2bbff;
-  --primary-container:          #7c3aed;
-  --on-primary:                 #3f008e;
-  --on-primary-container:       #ede0ff;
-  --on-primary-fixed:           #25005a;
-  --on-primary-fixed-variant:   #5a00c6;
-  --primary-fixed:              #eaddff;
-  --primary-fixed-dim:          #d2bbff;
-  --inverse-primary:            #732ee4;
-  --surface-tint:               #d2bbff;
+  --primary:                    #9fc5ff;
+  --primary-container:          #0b4ea2;
+  --on-primary:                 #ffffff;
+  --on-primary-container:       #e5efff;
+  --on-primary-fixed:           #062d60;
+  --on-primary-fixed-variant:   #0b4ea2;
+  --primary-fixed:              #d9e7ff;
+  --primary-fixed-dim:          #acc9f5;
+  --inverse-primary:            #0b4ea2;
+  --surface-tint:               #9fc5ff;
 
-  --secondary:                  #c3c0ff;
-  --secondary-container:        #3626ce;
-  --on-secondary:               #1d00a5;
-  --on-secondary-container:     #b3b1ff;
-  --secondary-fixed:            #e2dfff;
-  --secondary-fixed-dim:        #c3c0ff;
-  --on-secondary-fixed:         #0f0069;
-  --on-secondary-fixed-variant: #3323cc;
+  --secondary:                  #68c4ff;
+  --secondary-container:        #07548b;
+  --on-secondary:               #003452;
+  --on-secondary-container:     #b8e3ff;
+  --secondary-fixed:            #dff2ff;
+  --secondary-fixed-dim:        #b8e3ff;
+  --on-secondary-fixed:         #003452;
+  --on-secondary-fixed-variant: #07548b;
 
-  --tertiary:                   #4cd7f6;
-  --tertiary-container:         #007184;
-  --on-tertiary:                #003640;
-  --on-tertiary-container:      #b7efff;
-  --tertiary-fixed:             #acedff;
-  --tertiary-fixed-dim:         #4cd7f6;
-  --on-tertiary-fixed:          #001f26;
-  --on-tertiary-fixed-variant:  #004e5c;
+  --tertiary:                   #ff9a5c;
+  --tertiary-container:         #a13d00;
+  --on-tertiary:                #3b1200;
+  --on-tertiary-container:      #ffdcc8;
+  --tertiary-fixed:             #ffdcc8;
+  --tertiary-fixed-dim:         #ffb38b;
+  --on-tertiary-fixed:          #3b1200;
+  --on-tertiary-fixed-variant:  #a13d00;
 
   --surface:                    #131317;
   --surface-dim:                #131317;

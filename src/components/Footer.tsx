@@ -1,5 +1,7 @@
 "use client";
 
+import Image from "next/image";
+
 const footerLinks = [
   {
     heading: "Growth Engine",
@@ -43,6 +45,13 @@ export default function Footer() {
           {/* Brand column */}
           <div className="lg:col-span-5 flex flex-col gap-space-md">
             <div className="flex items-center gap-space-sm">
+              <Image
+                src="/hq-logo.jpeg"
+                alt="HQ Marketing Solutions"
+                width={64}
+                height={64}
+                className="h-16 w-16 object-contain shrink-0"
+              />
               <span className="font-headline-sm text-headline-sm text-on-surface">
                 HQ Marketing Solutions
               </span>

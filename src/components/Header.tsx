@@ -47,12 +47,11 @@ export default function Header() {
         <div className="flex items-center gap-space-md xl:gap-space-lg min-w-0">
           <Link href="#" className="flex items-center gap-2 sm:gap-space-sm group shrink-0">
             <Image
-              src="https://lh3.googleusercontent.com/aida/AEtjO1WMxT1KstKZ7LhboezzjQr6caHaJMMdnHtyi-to-8ha6upXg5GeMlvv8mo7js0sVijV-OkQBcyUqPonwSGwGONbD2Diniw91456Gl7ncbPYJatQsCGXN9HE5duufZHF2nHVHXrof9aLA4v5VllDJs13YRl8bcjkdctXhQgfSE4H35stQ8wqgiOQyxUdEZN2xwEX2pkv4b6rLBSNUMtcTMBxQejhwctPjpY1wsli7XY5"
+              src="/hq-logo.jpeg"
               alt="HQ Marketing Solutions Brand Mark"
               width={32}
               height={32}
               className="h-7 w-auto sm:h-8 object-contain shrink-0"
-              unoptimized
             />
             <span className="font-headline-sm text-base sm:text-lg xl:text-headline-sm text-on-surface tracking-tight group-hover:text-primary transition-colors font-bold truncate">
               <span className="inline sm:hidden">HQ Marketing</span>
@@ -137,7 +136,7 @@ export default function Header() {
           {/* Book Strategy Call CTA */}
           <a
             href="#growth-estimator"
-            className="hidden sm:inline-flex items-center justify-center px-3.5 sm:px-space-lg py-2 sm:py-space-sm rounded-full bg-primary-container text-on-primary font-body-sm text-xs sm:text-body-sm font-semibold hover:bg-primary hover:text-on-primary-fixed shadow-[0_0_24px_rgba(124,58,237,0.35)] transition-all whitespace-nowrap"
+            className="hidden sm:inline-flex items-center justify-center px-3.5 sm:px-space-lg py-2 sm:py-space-sm rounded-full bg-primary-container text-on-primary font-body-sm text-xs sm:text-body-sm font-semibold hover:bg-primary hover:text-on-primary-fixed shadow-[0_0_24px_rgba(11,78,162,0.35)] transition-all whitespace-nowrap"
           >
             Book Strategy Call
           </a>
@@ -199,7 +198,7 @@ export default function Header() {
             <a
               href="#growth-estimator"
               onClick={() => setMobileMenuOpen(false)}
-              className="w-full text-center py-3.5 rounded-full bg-primary-container text-on-primary font-body-md text-sm font-semibold hover:bg-primary shadow-[0_0_24px_rgba(124,58,237,0.4)] transition-all"
+              className="w-full text-center py-3.5 rounded-full bg-primary-container text-on-primary font-body-md text-sm font-semibold hover:bg-primary shadow-[0_0_24px_rgba(11,78,162,0.4)] transition-all"
             >
               Book Strategy Call
             </a>
